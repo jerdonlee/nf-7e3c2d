@@ -23,11 +23,11 @@ Use stable, unique IDs and publish the pack before adding its entry. Each remote
 
 ## Cebuano library
 
-The 19 Cebuano packs and their catalog are published in the public distribution repository. Build and validate using the commands in `docs/EGW_LIBRARY.md`; confirm redistribution rights before publishing. Files in the public repository can be accessed by anyone who discovers its address. Avoid reusing a versioned pack path for different bytes. Reader features and schema changes still require an app update. Downloaded lesson packages take precedence over the online lesson feed for their covered dates.
+The 19 Cebuano packs and their catalog are published in the public distribution repository. Build and validate using the commands in `docs/EGW_LIBRARY.md`; confirm redistribution rights before publishing. Files in the public repository can be accessed by anyone who discovers its address. Avoid reusing a versioned pack path for different bytes. Reader features and schema changes still require an app update. Downloaded lesson packages take precedence over the online lesson feed for their covered dates. The EGW reader currently exposes English and Cebuano tabs; EGW packages in other languages need a reader change before users can open them.
 
 ## Hymnal package (JSON)
 
-Use `kind: "hymnal"`, `format: "json"`. The reader currently supports collection `Hymnal`. Each collection/language/number must be unique and must not collide with existing bundled or downloaded hymns. Example:
+Use `kind: "hymnal"`, `format: "json"`. The reader currently supports collection `Hymnal`. Its dedicated language tabs cover English, Filipino, and Cebuano; other languages appear under All. Each collection/language/number must be unique and must not collide with existing bundled or downloaded hymns. Example:
 
 ```json
 {"schemaVersion":1,"hymns":[{"collection":"Hymnal","number":900,"language_code":"ceb","title":"Example","lyrics":"Verse text"}]}
