@@ -1,0 +1,116 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://example.invalid/schemas/catalog-v1.schema.json",
+  "title": "EGW library catalog v1",
+  "type": "object",
+  "required": [
+    "schemaVersion",
+    "revision",
+    "translations"
+  ],
+  "additionalProperties": false,
+  "properties": {
+    "schemaVersion": {
+      "const": 1
+    },
+    "revision": {
+      "type": "string",
+      "format": "date-time"
+    },
+    "translations": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/translation"
+      }
+    }
+  },
+  "$defs": {
+    "translation": {
+      "type": "object",
+      "required": [
+        "id",
+        "name",
+        "abbreviation",
+        "languageCode",
+        "languageName",
+        "version",
+        "format",
+        "compression",
+        "repositoryPath",
+        "sizeBytes",
+        "sha256",
+        "publishedAt",
+        "licenseName",
+        "redistributionApproved"
+      ],
+      "additionalProperties": true,
+      "properties": {
+        "id": {
+          "type": "string",
+          "pattern": "^[a-z0-9][a-z0-9_-]{0,79}$"
+        },
+        "name": {
+          "type": "string",
+          "minLength": 1
+        },
+        "abbreviation": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 12
+        },
+        "languageCode": {
+          "type": "string",
+          "pattern": "^[a-z]{2,3}(-[A-Za-z0-9]{2,8})*$"
+        },
+        "languageName": {
+          "type": "string",
+          "minLength": 1
+        },
+        "version": {
+          "type": "string",
+          "pattern": "^\\d+\\.\\d+\\.\\d+$"
+        },
+        "format": {
+          "const": "vespers-egw-pack-json-v1"
+        },
+        "compression": {
+          "const": "gzip"
+        },
+        "repositoryPath": {
+          "type": "string",
+          "pattern": "^packs/[a-z]{2,3}/[a-z0-9-]+/\\d+\\.\\d+\\.\\d+\\.json\\.gz$"
+        },
+        "sizeBytes": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "sha256": {
+          "type": "string",
+          "pattern": "^[a-f0-9]{64}$"
+        },
+        "publishedAt": {
+          "type": "string",
+          "format": "date-time"
+        },
+        "licenseName": {
+          "type": "string",
+          "minLength": 1
+        },
+        "licenseUrl": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "format": "uri"
+        },
+        "redistributionApproved": {
+          "type": "boolean"
+        },
+        "minimumReaderFormatVersion": {
+          "type": "integer",
+          "minimum": 1
+        }
+      }
+    }
+  }
+}
