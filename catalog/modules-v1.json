@@ -1,1 +1,15 @@
-{"schemaVersion":1,"modules":[]}
+{
+  "schemaVersion": 1,
+  "modules": [
+    {
+      "id": "hymnal-ceb-wholly-thine",
+      "title": "Wholly Thine (Cebuano)",
+      "kind": "hymnal",
+      "format": "json",
+      "repositoryPath": "content/hymnal/cebuano-wholly-thine-v1.json",
+      "expectedBytes": 760,
+      "sha256": "f8bfc5b600ccfed94881f98479707430490594b9693de1f88b528aab9a1a9c59",
+      "redistributionApproved": true
+    }
+  ]
+}
