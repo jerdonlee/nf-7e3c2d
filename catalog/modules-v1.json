@@ -2,13 +2,23 @@
   "schemaVersion": 1,
   "modules": [
     {
-      "id": "hymnal-ceb-wholly-thine",
-      "title": "Wholly Thine (Cebuano)",
+      "id": "hymnal-tagalog-philippine-edition",
+      "title": "Philippine Edition Hymnal (Tagalog)",
       "kind": "hymnal",
       "format": "json",
-      "repositoryPath": "content/hymnal/cebuano-wholly-thine-v1.json",
-      "expectedBytes": 760,
-      "sha256": "f8bfc5b600ccfed94881f98479707430490594b9693de1f88b528aab9a1a9c59",
+      "repositoryPath": "content/hymnal/tagalog-philippine-edition-v1.json",
+      "expectedBytes": 226921,
+      "sha256": "cce0240901af0d1b6fe338413ef159cdf285233e54ec6c09974902cd85dc7d69",
+      "redistributionApproved": true
+    },
+    {
+      "id": "hymnal-ceb-wholly-thine",
+      "title": "Philippine Edition Hymnal (Cebuano)",
+      "kind": "hymnal",
+      "format": "json",
+      "repositoryPath": "content/hymnal/cebuano-philippine-edition-v1.json",
+      "expectedBytes": 155131,
+      "sha256": "99e31b474788369497cb2790b705b7cb507466898988bdff82cc2c256dec8f88",
       "redistributionApproved": true
     }
   ]
