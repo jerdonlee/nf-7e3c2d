@@ -1,0 +1,14 @@
+{
+  "schemaVersion": 1,
+  "hymns": [
+    {
+      "collection": "Hymnal",
+      "number": 192,
+      "english_hymn_number": 191,
+      "language_code": "ceb",
+      "title": "Ginoo, Buot Kong Maimo",
+      "lyrics": "VERSE 1\nGinoo, buot kong maimo;\nTudloi Mo ako.\nBuot kong sundon ang sugo Mo;\nTabangi ako.\n\nCHORUS\nImo ko, Imo ko,\nImo ko, saad nako;\nImo ko, Imo ko,\nImo ko na, Ginoo.\n\nVERSE 2\nUnsay pulos sa bahandi ko,\nKon wa Ka, kon wa Ka?\nBiyaan ko silang tanan na;\nIkaw’ng bahandi.\n\nVERSE 3\nBiyaan ko’ng kalipay dinhi;\nDuol Ka, duol Ka.\nDiha Kanimo mahupay ko;\nIkaw’ng kalipay.",
+      "source": "Original Cebuano translation for Vespers of Franklin Edson Belden’s public-domain Wholly Thine (1886)."
+    }
+  ]
+}
